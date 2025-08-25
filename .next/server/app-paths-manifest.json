@@ -1,0 +1,7 @@
+{
+  "/(main)/ProductsPageSSR/page": "app/(main)/ProductsPageSSR/page.js",
+  "/(main)/ProductsPageSSG/page": "app/(main)/ProductsPageSSG/page.js",
+  "/(main)/ProductsPageCSR/page": "app/(main)/ProductsPageCSR/page.js",
+  "/(main)/ProductsPageISR/page": "app/(main)/ProductsPageISR/page.js",
+  "/(main)/ProductsPageRSC/page": "app/(main)/ProductsPageRSC/page.js"
+}

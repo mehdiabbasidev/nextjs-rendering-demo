@@ -1,0 +1,35 @@
+{
+  "pages": {
+    "/(main)/ProductsPageSSR/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/(main)/ProductsPageSSR/page.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/layout.css",
+      "static/chunks/app/layout.js"
+    ],
+    "/(main)/ProductsPageSSG/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/(main)/ProductsPageSSG/page.js"
+    ],
+    "/(main)/ProductsPageISR/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/(main)/ProductsPageISR/page.js"
+    ],
+    "/(main)/ProductsPageCSR/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/(main)/ProductsPageCSR/page.js"
+    ],
+    "/(main)/ProductsPageRSC/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/(main)/ProductsPageRSC/page.js"
+    ]
+  }
+}
